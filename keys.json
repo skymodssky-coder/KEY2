@@ -216,18 +216,6 @@
         "Allowoffline": true
     },
     {
-        "device_id": "4d46f77919af6570",
-        "key": "4d46f77919af6570",
-        "expirydate": "15-06-8025",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "dde350065816e98d",
-        "key": "dde350065816e98d",
-        "expirydate": "15-06-8025",
-        "Allowoffline": true
-    },
-    {
         "device_id": "2d5add5831b669ef",
         "key": "2d5add5831b669ef",
         "expirydate": "15-06-8025",
@@ -242,12 +230,6 @@
     {
         "device_id": "96f380a0597f0876",
         "key": "96f380a0597f0876",
-        "expirydate": "15-06-8025",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "69407e9637fdbbd0",
-        "key": "69407e9637fdbbd0",
         "expirydate": "15-06-8025",
         "Allowoffline": true
     },
@@ -282,7 +264,7 @@
         "Allowoffline": true
     },
     {
-        "device_id": "f3515c53338c4348", 
+        "device_id": "f3515c53338c4348",
         "key": "f3515c53338c4348",
         "expirydate": "15-06-8025",
         "Allowoffline": true
@@ -312,12 +294,6 @@
         "Allowoffline": true
     },
     {
-        "device_id": "bfecac45af4c9882",
-        "key": "bfecac45af4c9882",
-        "expirydate": "15-06-8025",
-        "Allowoffline": true
-    },
-    {
         "device_id": "6e510d98e15fcd18",
         "key": "6e510d98e15fcd18",
         "expirydate": "15-06-8025",
@@ -326,12 +302,6 @@
     {
         "device_id": "6397e53009024020",
         "key": "6397e53009024020",
-        "expirydate": "15-06-8025",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "8dc55f9eb3126402",
-        "key": "8dc55f9eb3126402",
         "expirydate": "15-06-8025",
         "Allowoffline": true
     },
@@ -357,12 +327,6 @@
         "device_id": "16ecf61fe9c0d694",
         "key": "16ecf61fe9c0d694",
         "expirydate": "15-06-8025",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "",
-        "key": "",
-        "expirydate": "",
         "Allowoffline": true
     },
     {
